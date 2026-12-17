@@ -1,1 +1,71 @@
-{"about":[{"date":"2026-12-17","message":"Setting up a professional GitHub profile"},{"date":"2026-12-16","message":"Building with AI: video, motion and the web"}],"links":{"email":"mailto:Ma7moud-Radw3n@users.noreply.github.com","github":"https://github.com/Ma7moud-Radw3n"},"location":"MONTREAL, CANADA","name":"MAHMOUD","photo":"profile/assets/photo.jpg","projects":[],"role":"Designer & vibe-coder, building with AI","stack":["Next.js","TypeScript","React","React Native","Expo","Supabase","Figma","Vercel","GitHub","Git","Cursor","opencode","Codex"],"username":"Ma7moud-Radw3n"}
+{
+  "about": [
+    {
+      "date": "2026-12-17",
+      "message": "Setting up a professional GitHub profile"
+    },
+    {
+      "date": "2026-12-16",
+      "message": "Building with AI: video, motion and the web"
+    }
+  ],
+  "links": {
+    "email": "mailto:Ma7moud-Radw3n@users.noreply.github.com",
+    "github": "https://github.com/Ma7moud-Radw3n"
+  },
+  "location": "MONTREAL, CANADA",
+  "name": "MAHMOUD",
+  "photo": "profile/assets/photo.jpg",
+  "projects": [
+    {
+      "name": "al-ibtisama-dental-center",
+      "url": "https://muse.ai/s/mrkz-lbtsm-ll-snn-yw6xaxixulxqr6xq/eo_VOvSxB7XZirMK38PmyhUvAHIi_K9iUJzj3fbqFoY",
+      "description": "Professional Arabic RTL website for a dental center: services, branches, hours and WhatsApp booking.",
+      "language": "TypeScript",
+      "tags": [
+        "RTL",
+        "Web",
+        "WhatsApp"
+      ]
+    },
+    {
+      "name": "animated-github-profile",
+      "url": "https://github.com/Ma7moud-Radw3n/Ma7moud-Radw3n",
+      "description": "Animated SVG profile cards drawn from rounded squares, light and dark, refreshed daily by GitHub Actions.",
+      "language": "JavaScript",
+      "tags": [
+        "SVG",
+        "Animation",
+        "Actions"
+      ]
+    },
+    {
+      "name": "ai-video-studio",
+      "url": "https://github.com/Ma7moud-Radw3n",
+      "description": "AI video workflow: skills, scenes, motion, voice and final edit for short-form content.",
+      "language": "Markdown",
+      "tags": [
+        "AI",
+        "Motion",
+        "Video"
+      ]
+    }
+  ],
+  "role": "Designer & vibe-coder, building with AI",
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "React",
+    "React Native",
+    "Expo",
+    "Supabase",
+    "Figma",
+    "Vercel",
+    "GitHub",
+    "Git",
+    "Cursor",
+    "opencode",
+    "Codex"
+  ],
+  "username": "Ma7moud-Radw3n"
+}
