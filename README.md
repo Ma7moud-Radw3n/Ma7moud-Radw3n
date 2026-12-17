@@ -22,18 +22,18 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img src="profile/cards/stats-dark.svg" alt="Stats — 486 commits, 38 PRs, 21 issues, 17 stars, 10 repos" width="49%">
+  <img src="profile/cards/stats-dark.svg" alt="Stats — 11 commits, 0 PRs, 0 issues, 0 stars, 1 repos" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-  <img src="profile/cards/languages-dark.svg" alt="Languages — TypeScript 64.8%, CSS 15.1%, JavaScript 11.6%, HTML 6.0%, other 2.5%" width="49%">
+  <img src="profile/cards/languages-dark.svg" alt="Languages — JavaScript 100.0%" width="49%">
 </picture>
 </p>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img src="profile/cards/streak-dark.svg" alt="Contributions — 612 total, current streak 6 days, longest 29 days" width="100%">
+  <img src="profile/cards/streak-dark.svg" alt="Contributions — 13 total, current streak 1 days, longest 1 days" width="100%">
 </picture>
 </p>
 
